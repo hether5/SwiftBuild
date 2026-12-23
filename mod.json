@@ -1,0 +1,9 @@
+{
+  "name": "swift-build",
+  "displayName": "Мгновенная стройка",
+  "author": "Codex",
+  "description": "Ускоряет строительство и разборку всех блоков. Стоимость и исследования остаются прежними.",
+  "version": "1.0",
+  "minGameVersion": "160",
+  "iosCompatible": true
+}
